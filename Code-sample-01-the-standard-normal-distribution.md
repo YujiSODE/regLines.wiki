@@ -36,4 +36,5 @@
 ![1519969884_nrmdist](https://user-images.githubusercontent.com/19919184/36943454-08b613d4-1fcd-11e8-84e9-888a03e7691d.png)  
 output script is [here](https://gist.github.com/YujiSODE/f8548df74432bbf10563cc52cee07e48)  
 ## Generated random variables
-![normal_randomvar](https://user-images.githubusercontent.com/19919184/36944389-7896cd54-1fde-11e8-8733-ec22246faf7f.png)
+![normal_randomvar](https://user-images.githubusercontent.com/19919184/36944389-7896cd54-1fde-11e8-8733-ec22246faf7f.png)  
+[Wiki](https://github.com/YujiSODE/regLines/wiki)
