@@ -9,7 +9,7 @@
     #input data range: 0.3
     ::regLines::reglines $x $y "reglinesSample[clock seconds]";
 
-![1520603057_bmddist](https://user-images.githubusercontent.com/19919184/37213457-6d98e372-23f5-11e8-953a-5e74c8e8a475.png)  
+![1520603057_bmddist](https://user-images.githubusercontent.com/19919184/37962913-ac3b448e-31f7-11e8-943c-c600774673de.png)  
 output script is [here](https://gist.github.com/YujiSODE/fd0b6164461cbd5df862c11cb38f2fcf)  
 ### Generated random variables using interval of 0.3
 ![1520604859datafreq](https://user-images.githubusercontent.com/19919184/37212169-9ee57fca-23f1-11e8-82f5-8f9cd417cba3.png)  
